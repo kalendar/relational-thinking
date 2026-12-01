@@ -1,10 +1,10 @@
 {
   "114": {
-    "commit": "4e25b29ff295457d9e16ad12dcd7b0875a0ab986",
+    "commit": "9a6887301b48945132f86aa20ac7f85bcde504c9",
     "file": "chapter-12.md",
-    "live_sha256": "391e6a48af1143f0d6cdcda96fa8b3ca0c55b702b31007306a6a4c310f20a009",
-    "modified_gmt": "2026-10-26T18:22:47",
-    "sent_sha256": "88d45cefef5e161a16670e5fa5537ede4f9bd6c90b71a095baa66177279a2201",
+    "live_sha256": "7188a12145d258138e79ddb2bc2151cac3e17862d8a3100b3a59b20871c3e354",
+    "modified_gmt": "2026-12-01T17:16:57",
+    "sent_sha256": "e61f851ccf3c793e3ff02dba955fc33d6ab9b61338b9dc780c625ddbc585203d",
     "slug": "when-relational-isnt-enough"
   },
   "21": {
@@ -96,19 +96,19 @@
     "slug": "data-integrity-and-constraints"
   },
   "46": {
-    "commit": "4e25b29ff295457d9e16ad12dcd7b0875a0ab986",
+    "commit": "9a6887301b48945132f86aa20ac7f85bcde504c9",
     "file": "chapter-13.md",
-    "live_sha256": "e0ca488eee22e022d575517759dfb32583a7c24aa795b44cac4a106aedf9dfb8",
-    "modified_gmt": "2026-10-26T18:22:50",
-    "sent_sha256": "168439d6d699fd67e06476c682e4b8662b9103102a8ed47b0d8d29176a552795",
+    "live_sha256": "a7f1a66b32f838a5172de4a6a395018e63735b0b94b80c2c4e80b0162990be13",
+    "modified_gmt": "2026-12-01T17:17:01",
+    "sent_sha256": "6137144bd717ba7e18b181ada5edcbe2a95167d8173434aaffae498893826583",
     "slug": "data-at-scale-and-the-modern-data-stack"
   },
   "48": {
-    "commit": "a5b644e348ed35a220b734f8138760f915f70997",
+    "commit": "9a6887301b48945132f86aa20ac7f85bcde504c9",
     "file": "chapter-14.md",
-    "live_sha256": "925cacd43733397df2a669391b9adf614b2d21f25c21a5c22cacb8ad512f83c0",
-    "modified_gmt": "2026-11-10T18:14:27",
-    "sent_sha256": "b84ad4523ebfa5548a83843752433817da2d64067ef82cccb4f6b2f5928e2c4f",
+    "live_sha256": "4e04e565406a4fcc10220f6fc242b815f6855bc02992ed969619f57ff1d62e7f",
+    "modified_gmt": "2026-12-01T17:17:04",
+    "sent_sha256": "613f42a2a53c42308128cdc7d6281ba66afa5c007723767830f0c207986b9e8a",
     "slug": "capstone-and-the-future-of-data-work"
   }
 }
