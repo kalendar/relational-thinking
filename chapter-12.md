@@ -1,5 +1,13 @@
 # Chapter 12: When Relational Isn't Enough
 
+By the end of this chapter, you will be able to:
+
+- **Explain** the three pressures that push some systems past the relational model: schemas that change too fast, the impedance mismatch, and the cost of joins at very large scale.
+- **Describe** the four main NoSQL data models (document, key-value, graph, and columnar) and **identify** the kind of problem each one is built to solve.
+- **Decide** when a JSON column in a relational database makes sense and when the data should be normalized into tables instead, and **explain** which integrity guarantees you give up inside JSON.
+- **Choose** a data model for a business scenario by weighing structure, query patterns, scale, consistency, and schema stability, and **justify** defaulting to relational unless there is a specific reason not to.
+- **Explain** polyglot persistence and why one application might use several kinds of databases at the same time.
+
 ---
 
 Everything in this book up to this point has been about relational databases. And for good reason: the relational model is the dominant paradigm in data management, it has been for 50 years, and the overwhelming majority of business data still lives in relational systems. If you understand relational thinking, you understand the foundation of most data work.
@@ -139,7 +147,7 @@ Edge: FOLLOWS {from: "maya_j", to: "mlee", since: "2025-10-01"}
 Edge: FOLLOWS {from: "mlee", to: "maya_j", since: "2025-10-03"}
 ```
 
-Finding all users within two hops of Maya is a graph traversal — a natural operation for a graph database. In a relational database, you'd need a join to find Maya's direct follows, then another join (or a recursive query) to find their follows, and the performance degrades badly as the network gets larger and the paths get longer.
+Finding all users within two hops of Maya is a graph traversal — a natural operation for a graph database. In a relational database, you'd need one join to find Maya's direct follows, then another join to find their follows, and the performance degrades badly as the network gets larger and the paths get longer.
 
 **Use cases:** social networks (who follows whom, friend recommendations), fraud detection (detecting rings of accounts that transfer money to each other), recommendation engines (finding items similar to what a user liked, based on what similar users liked), knowledge graphs (mapping relationships between concepts, entities, and facts).
 

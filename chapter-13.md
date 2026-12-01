@@ -1,5 +1,14 @@
 # Chapter 13: Data at Scale and the Modern Data Stack
 
+By the end of this chapter, you will be able to:
+
+- **Compare** OLTP and OLAP systems by the work they do, the queries they run, and how their schemas are designed, and **explain** why most organizations keep them separate.
+- **Describe** a star schema and **distinguish** fact tables from dimension tables.
+- **Trace** data through the modern data stack, from source systems through ingestion, the warehouse, transformation, and BI tools, and **compare** data warehouses, data lakes, and lakehouses.
+- **Contrast** ETL with ELT and **explain** why ELT has become the more common approach.
+- **Explain** how BI tools turn every chart into a SQL query, and how semantic layers keep different teams from defining the same metric in different ways.
+- **Evaluate** what AI can and cannot do with data, and **explain** why knowing when a query is logically wrong is the data professional's most durable skill.
+
 ---
 
 The databases we've designed throughout this book — the concert ticketing system, the music streaming schema, the campus sports league — are designed to handle the day-to-day work of running a business. A student buys a ticket; the ticket record is inserted. A song gets played; a stream event is recorded. An artist updates their bio; the row is changed. These are small, fast, precise operations on current data.
@@ -245,7 +254,7 @@ AI tools — large language models like the one you've been using throughout thi
 
 **What AI does well:**
 
-*Writing syntax.* Given a clear description of what you want, a schema, and the relevant tables, AI can write correct SQL for a wide range of queries. Simple queries, complex joins, window functions, CTEs — all of these are within reach of modern AI with good prompting.
+*Writing syntax.* Given a clear description of what you want, a schema, and the relevant tables, AI can write correct SQL for a wide range of queries. Simple queries, complex joins, even the advanced SQL features you'll see in Chapter 14 — all of these are within reach of modern AI with good prompting.
 
 *Boilerplate transformation.* Writing the same type of data transformation in multiple variations (format a date this way, standardize these values, calculate this derived field) is tedious for humans and easy for AI.
 
@@ -291,7 +300,7 @@ As you leave this course, here's how to think about your continued learning:
 
 **Use AI as a learning tool, not just a shortcut.** When AI generates SQL you don't fully understand, dig into it. Ask the AI to explain each clause. Modify it and see what changes. Break it intentionally and understand why it breaks. The goal isn't to have AI write all your queries — it's to understand data well enough that you can use AI effectively and critically.
 
-**Stay curious about data quality.** Most data problems aren't interesting algorithm problems or clever query optimizations. They're data quality problems: missing values, inconsistent formats, orphaned records, wrong grain. Developing an instinct for data quality — asking "where did this number come from and can I trust it?" — is more valuable in practice than knowing any particular syntax.
+**Stay curious about data quality.** Most data problems aren't interesting algorithm problems or clever tricks to make queries run faster. They're data quality problems: missing values, inconsistent formats, orphaned records, wrong grain. Developing an instinct for data quality — asking "where did this number come from and can I trust it?" — is more valuable in practice than knowing any particular syntax.
 
 **Learn to communicate about data.** The ability to explain a data model to a non-technical stakeholder, to translate a business question into a precise data question, and to present analysis with appropriate caveats is enormously valuable and underrated. Data work happens inside organizations. Organizations are full of people who don't think in tables and queries. The bridge between those worlds is worth building.
 
@@ -331,9 +340,9 @@ In an AI-assisted world, AI writes syntax well and handles boilerplate transform
 
 **Lakehouse** — An architectural pattern combining the cheap, flexible storage of a data lake with the structure, performance, and ACID guarantees of a data warehouse.
 
-**ETL (Extract, Transform, Load)** — A data pipeline process that extracts data from source systems, transforms it into the target format, and loads it into the warehouse. Transformation happens before loading.
+**ETL (Extract, Transform, Load)** — A process that extracts data from source systems, transforms it into the target format, and loads it into the warehouse. Transformation happens before loading.
 
-**ELT (Extract, Load, Transform)** — A data pipeline process that extracts and loads raw data first, then transforms it inside the warehouse using SQL. Has become dominant in cloud-based stacks.
+**ELT (Extract, Load, Transform)** — A process that extracts and loads raw data first, then transforms it inside the warehouse using SQL. Has become dominant in cloud-based stacks.
 
 **dbt (data build tool)** — A widely used tool for managing ELT transformations as version-controlled SQL SELECT statements. A standard part of the modern data stack.
 
@@ -342,8 +351,6 @@ In an AI-assisted world, AI writes syntax well and handles boilerplate transform
 **Semantic layer** — A centralized layer where metric definitions are maintained once and shared across all reports, ensuring consistency in how key metrics are calculated.
 
 **Data dictionary** — Documentation that defines each table, column, and valid value in a database. Turns cryptic column names and codes into self-explanatory definitions.
-
-**Polyglot persistence** — Using multiple database systems within a single application, each chosen for its strengths. (Also defined in Chapter 12.)
 
 ---
 
@@ -408,7 +415,7 @@ The activities below are designed to be completed with a generative AI tool such
 
 ### Activity 13.3 — Practice: Trace the Data Stack
 
-*This activity walks you through a realistic data pipeline from end to end, asking you to identify what happens at each step.*
+*This activity walks you through the realistic path data takes from end to end, asking you to identify what happens at each step.*
 
 ---
 

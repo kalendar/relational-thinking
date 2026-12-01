@@ -1,5 +1,13 @@
 # Chapter 14: Capstone and the Future of Data Work
 
+By the end of this chapter, you will be able to:
+
+- **Summarize** the arc of the course, from data as a way of seeing to querying and design, and **explain** the difference between knowing SQL and thinking relationally.
+- **Assess** your own skills against the core abilities of the course and **identify** the areas that need more practice.
+- **Critique** a peer's database design by tracing queries, checking grain, and probing edge cases, and **distinguish** a good design from a great one.
+- **Apply** data literacy habits, such as asking "Where does this number come from?" and spotting hidden filters, to the reports and dashboards you see at work.
+- **Build** a plan for continued learning in advanced SQL, data engineering, and analytics that keeps up with changing tools and AI.
+
 ---
 
 You started this book with a simple observation: data is a way of seeing. Every act of collecting and structuring data reflects a choice about what matters, who matters, and what questions are worth asking. From that philosophical starting point, you've traveled a long way.

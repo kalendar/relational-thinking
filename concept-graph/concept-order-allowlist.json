@@ -8,5 +8,10 @@
     "chapter": 10,
     "concept": "transaction",
     "reason": "Chapter 10 uses 'transaction' in its everyday business sense (a sale or purchase recorded in a table); Chapter 11 introduces database transactions and ACID"
+  },
+  {
+    "chapter": 13,
+    "concept": "modern data stack",
+    "reason": "Chapter 13 teaches the modern data stack (section 13.2 is titled for it); the graph places its introduction at a Chapter 14 recap sentence"
   }
 ]
