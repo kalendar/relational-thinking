@@ -352,8 +352,6 @@ In an AI-assisted world, AI writes syntax well and handles boilerplate transform
 
 **Data dictionary** — Documentation that defines each table, column, and valid value in a database. Turns cryptic column names and codes into self-explanatory definitions.
 
-**Polyglot persistence** — Using multiple database systems within a single application, each chosen for its strengths. (Also defined in Chapter 12.)
-
 ---
 
 ## Interactive Activities
